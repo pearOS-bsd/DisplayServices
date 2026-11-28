@@ -21,7 +21,7 @@ Open: the real panel's Display slider and its page (Dark Mode, Night Shift, True
 4. Match Apple: call order and values observed on the Mac (dtrace of the real Control Center and of the F1/F2 keys), REA of the framework for the return codes.
 
 ## Existing code to reuse
-`apps/controlcenter-cocoa/CCPlatform.c` (`ccp_brightness_*`, `ccp_kbd_*`), `apps/topbar/ControlCenter.m` (`HwBrightness`, `SoftDim`).
+`apps/controlcenter-cocoa/CCPlatform.c` (`ccp_brightness_*`, `ccp_kbd_*`).
 
 ## Rules for this repository
 - Our code: BSD-2-Clause. Apple files are never copied here: reference material is read from the user's own Mac (`macdeps`), notes and measured values are written in our own words (`docs/`).
